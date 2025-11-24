@@ -1,0 +1,6 @@
+# Git ignore for Node.js projects
+# Do not commit dependencies
+node_modules/
+
+# Ignore ads static folder
+public/ads/

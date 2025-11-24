@@ -1,0 +1,3 @@
+# Git ignore for Node.js projects
+# Do not commit dependencies
+node_modules/
